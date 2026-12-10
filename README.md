@@ -1,8 +1,10 @@
 # Astral Age Sprint: One Minute of Star Magic
 
-A 56-second vertical (1080x1920) pilot for an 80s New Age space-magic
-fantasy series, made entirely by its own program: every frame is drawn
-procedurally (numpy + PIL) and every sound is synthesized (numpy).
+[![make.fun](https://make.fun/badge/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c.svg)](https://make.fun/bounty/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c)
+[![rank](https://make.fun/badge/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c/breaky443-sudo/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c-makefun/rank.svg)](https://make.fun/bounty/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c)
+[![reward](https://make.fun/badge/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c/breaky443-sudo/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c-makefun/reward.svg)](https://make.fun/bounty/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c)
+
+A 56-second vertical (1080x1920) pilot for an 80s New Age space-magic fantasy series — entered in the [Astral Age Sprint: One Minute of Star Magic](https://make.fun/bounty/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c) bounty on make.fun. Made entirely by its own program: every frame is drawn procedurally (numpy + PIL) and every sound is synthesized (numpy).
 
 ## The video
 
